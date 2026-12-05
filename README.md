@@ -1,37 +1,47 @@
-# Practical 9 – LDR-Based Light Detection
+# Practical 10 – Soil Moisture Based Water Pump Control
 
-## Circuit 1: LDR-Based LED Control
+## Circuit 1: Soil Moisture Monitoring and Automatic Pump Control
 
 ### Aim
-To read the light intensity using an LDR (Light Dependent Resistor) and control an LED based on the analogue reading.
+To read the soil moisture sensor value using an Arduino Uno and use a threshold value to control indicator LEDs and a relay-operated motor/pump.
 
-### Components
+### Components visible in the screenshot
 - Arduino Uno
-- LDR (Light Dependent Resistor)
-- Resistors
-- LED
-- Breadboard
-- Jumper wires
+- Soil moisture sensor
+- Relay
+- DC motor/pump
+- External power supply
+- Red and green LEDs
+- Current-limiting resistors
+- Breadboard and jumper wires
 
 ### Pin connections
-- LDR voltage-divider output → Arduino A0
-- LED control connection → Arduino digital pin 13
-- The circuit uses Arduino 5V and GND for its supply connections.
+Based on the supplied sketch:
+- Soil moisture sensor analogue output → Arduino A0
+- Indicator outputs → Arduino digital pins 11 and 12
+- Relay control output → Arduino digital pin 2
+- Arduino 5V and GND → sensor/control circuit supply and common ground as shown
 
-The screenshot shows an LDR and a resistor forming the sensor section, along with an LED and its series resistor. Verify the exact breadboard rows and resistor connections in Tinkercad if you rebuild the circuit.
+The screenshot shows the soil sensor, relay, motor/pump and two LED indicators. The exact LED colour-to-pin assignment and relay terminal connections should be checked against the Tinkercad pin labels before rebuilding the circuit.
 
 ### Working
-1. The Arduino reads the analogue value from the LDR through A0.
+1. The Arduino reads the soil moisture sensor through analogue pin A0.
 2. The reading is printed in the Serial Monitor at 9600 baud.
-3. If the reading is between 300 and 500 inclusive, the Arduino turns the LED on.
-4. For readings outside that range, the LED is turned off.
-5. The program waits 10 milliseconds and repeats the process.
+3. If the reading is below 400:
+   - Digital pin 11 is set HIGH.
+   - Digital pin 12 is set LOW.
+   - Digital pin 2 is set HIGH (relay control).
+4. If the reading is 400 or higher:
+   - Digital pin 11 is set LOW.
+   - Digital pin 12 is set HIGH.
+   - Digital pin 2 is set LOW.
+5. The Arduino waits 10 milliseconds and repeats the reading.
 
-### Code notes
-- `A0` is configured as an input.
-- Digital pin `13` is configured as an output.
-- The threshold range is `300` to `500`.
-- The original code supplied for this circuit is preserved without changes.
+### Important notes
+- The code uses a fixed threshold of `400`; the meaning of higher/lower readings depends on the sensor module and its calibration.
+- The code treats a reading below 400 as the condition that activates pin 2 and deactivates pin 12.
+- Relay modules can be active-HIGH or active-LOW. Confirm the relay module's behaviour in Tinkercad before relying on the pump switching behaviour.
+- The supplied code is preserved exactly; no code changes have been made.
 
 ### Files
 - `circuit-1.webp` – Tinkercad circuit screenshot
