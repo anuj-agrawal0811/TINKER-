@@ -1,0 +1,95 @@
+<!DOCTYPE>
+<HTML>
+<HEAD>
+<TITLE>DELULU UNIVERSITY </TITLE>
+</head>
+<body>
+<CENTER>
+<IMG SRC="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgLHO4DtUSGCgwzvHY7qIWCsIbleRGL_4Ih4R4BAszcA&s"
+</CENTER>
+
+<nav><a href="#home">HOME </a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<a href ="#about us">ABOUT US </a> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<a href ="#courses">COURSES</a> &nbsp; &nbsp; &nbsp; &nbsp;
+<a href ="#fees structure">FEES STRUCTURE</a> &nbsp; &nbsp; &nbsp; &nbsp;
+<a href="#support">SUPPORT </a> &nbsp; &nbsp; &nbsp; &nbsp;
+
+
+</nav>
+<hr>
+
+<section id=home></section> 
+
+
+</head>
+<head>
+    
+    <title>Delulu University</title>
+</head>
+</center>
+<body>
+<h2 id="home">Home</h2>
+    <p>
+        Welcome to Delulu University! We offer cutting-edge programs designed 
+        to help students achieve their dreams and build successful careers. 
+        Explore our academic offerings and discover a vibrant learning community.
+    </p>
+
+    <br><br>
+
+    <h2 id="about">About Us</h2>
+    <p>
+        Delulu University is dedicated to academic excellence, innovation, and holistic development. 
+        Our modern campus and experienced faculty foster an environment where students thrive, 
+        innovate, and become leaders in their respective fields.
+    </p>
+
+    <br><br>
+
+    <h2 id="courses">Courses Offered</h2>
+    <ul>
+        <li>B.Tech in Computer Science & Engineering</li>
+        <li>B.Sc in Data Science & Artificial Intelligence</li>
+        <li>Bachelor of Business Administration (BBA)</li>
+        <li>B.Sc in Cyber Security</li>
+    </ul>
+
+    <br><br>
+
+    <h3>Fee Structure</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Course</th>
+            <th>Annual Fees</th>
+        </tr>
+        <tr>
+            <td>Computer Science & Engineering</td>
+            <td>₹1,50,000</td>
+        </tr>
+        <tr>
+            <td>Data Science & AI</td>
+            <td>₹1,30,000</td>
+        </tr>
+        <tr>
+            <td>Business Administration</td>
+            <td>₹1,00,000</td>
+        </tr>
+        <tr>
+            <td>Cyber Security</td>
+            <td>₹1,20,000</td>
+        </tr>
+    </table>
+
+    <br><br><br>
+
+    <h2 id="support">Support & Contact</h2>
+    <p>Need help or have questions? Our support team is here to assist you.</p>
+    
+    <p><strong>Email:</strong> support@delulu.edu.in</p>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Helpdesk Hours:</strong> Monday – Friday, 9:00 AM – 5:00 PM</p>
+
+    <hr>
+
+</body>
+</html>
