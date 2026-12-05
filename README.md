@@ -1,30 +1,38 @@
-# Prac 7: LED Blinking
+# Practical 9 – LDR-Based Light Detection
 
-## Project overview
-This Arduino sketch demonstrates a basic LED blinking program. It configures the built-in LED as an output, switches it ON for one second, then OFF for one second, and repeats continuously.
+## Circuit 1: LDR-Based LED Control
 
-## Circuit image
-![Prac 7 circuit](circuit.webp)
+### Aim
+To read the light intensity using an LDR (Light Dependent Resistor) and control an LED based on the analogue reading.
 
-## Arduino code
-The supplied sketch is saved as [`prac7.ino`](prac7.ino).
-
-## How the code works
-1. `setup()` runs once when the Arduino starts.
-2. `pinMode(LED_BUILTIN, OUTPUT)` configures the board's built-in LED pin as an output.
-3. `loop()` runs repeatedly.
-4. `digitalWrite(LED_BUILTIN, HIGH)` turns the built-in LED ON.
-5. `delay(1000)` waits for 1000 milliseconds (1 second).
-6. `digitalWrite(LED_BUILTIN, LOW)` turns the built-in LED OFF.
-7. The next `delay(1000)` waits another second before the cycle repeats.
-
-## Important circuit/code note
-The supplied code controls `LED_BUILTIN` (the Arduino Uno's onboard LED, normally on digital pin 13). It does not read a pushbutton or explicitly control the external LED shown in the supplied circuit screenshot. The screenshot and code have therefore been included as supplied, but check the Tinkercad wiring and intended practical before treating them as a matched circuit-and-code pair.
-
-## Components visible in the supplied circuit screenshot
+### Components
 - Arduino Uno
+- LDR (Light Dependent Resistor)
+- Resistors
+- LED
 - Breadboard
-- External LED
-- Pushbutton
-- Resistor
 - Jumper wires
+
+### Pin connections
+- LDR voltage-divider output → Arduino A0
+- LED control connection → Arduino digital pin 13
+- The circuit uses Arduino 5V and GND for its supply connections.
+
+The screenshot shows an LDR and a resistor forming the sensor section, along with an LED and its series resistor. Verify the exact breadboard rows and resistor connections in Tinkercad if you rebuild the circuit.
+
+### Working
+1. The Arduino reads the analogue value from the LDR through A0.
+2. The reading is printed in the Serial Monitor at 9600 baud.
+3. If the reading is between 300 and 500 inclusive, the Arduino turns the LED on.
+4. For readings outside that range, the LED is turned off.
+5. The program waits 10 milliseconds and repeats the process.
+
+### Code notes
+- `A0` is configured as an input.
+- Digital pin `13` is configured as an output.
+- The threshold range is `300` to `500`.
+- The original code supplied for this circuit is preserved without changes.
+
+### Files
+- `circuit-1.webp` – Tinkercad circuit screenshot
+- `circuit-1.ino` – Original Arduino sketch

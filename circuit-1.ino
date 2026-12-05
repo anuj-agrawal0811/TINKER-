@@ -1,16 +1,20 @@
-// C++ code
+//c++
 //
+int LDR_VAL = 0;
 void setup()
 {
-  pinMode(3, OUTPUT);
-  pinMode(4, OUTPUT);
+pinMode(A0,INPUT);
+Serial.begin(9600);
+pinMode(13,OUTPUT);
 }
-
 void loop()
 {
-  digitalWrite(3, HIGH);
-  digitalWrite(4, LOW);
-  delay(1000); // Wait for 1000 millisecond(s)
-  digitalWrite(3, LOW);
-  digitalWrite(4, HIGH);
-}S
+LDR_VAL = analogRead(A0);
+Serial.println(LDR_VAL);
+  if (LDR_VAL>=300 && LDR_VAL<=500){
+    digitalWrite(13,HIGH);
+  }else{
+     digitalWrite(13,LOW);  
+  }
+  delay(10);
+}
