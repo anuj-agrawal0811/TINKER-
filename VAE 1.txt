@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuj Agrawal | Portfolio</title>
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- INTERNAL CSS (Basics Only) -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #3E362E;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #4A5D4E;
+            padding: 14px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            display: inline-block;
+            color: #F4EFE6;
+            background-color: #3B4B3E;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 4px 6px;
+            padding: 8px 14px;
+            border: 1px solid #8A9A8C;
+            border-radius: 4px;
+        }
+
+        nav a:hover {
+            background-color: #BC6C25;
+            color: #FFFFFF;
+        }
+
+        .container {
+            width: 82%;
+            max-width: 860px;
+            margin: 28px auto;
+            background-color: #FAF8F5;
+            padding: 28px;
+            border: 1px solid #D5C7B3;
+        }
+
+        h1 {
+            text-align: center;
+            color: #3E362E;
+        }
+
+        h2 {
+            color: #BC6C25;
+            border-bottom: 2px solid #D5C7B3;
+            padding-bottom: 6px;
+            margin-top: 28px;
+        }
+
+        .chip-link {
+            display: inline-block;
+            background-color: #EAE0D2;
+            color: #3E362E;
+            border: 1px solid #B6A38E;
+            padding: 5px 12px;
+            margin: 4px 6px 4px 0;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 15px;
+        }
+
+        .chip-link:hover {
+            background-color: #606C38;
+            color: #FFFFFF;
+        }
+
+        .link-btn {
+            display: inline-block;
+            background-color: #4A5D4E;
+            color: #F4EFE6;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 14px;
+            margin: 6px 6px 6px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .link-btn:hover {
+            background-color: #BC6C25;
+        }
+
+        .text-link {
+            color: #4A5D4E;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .text-link:hover {
+            color: #BC6C25;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 14px;
+            background-color: #FFFFFF;
+        }
+
+        th, td {
+            border: 1px solid #C8B8A6;
+            padding: 11px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #606C38;
+            color: #F4EFE6;
+            text-transform: capitalize;
+        }
+
+        tr:nth-child(even) {
+            background-color: #F4EFE6;
+        }
+
+        footer {
+            background-color: #3E362E;
+            color: #F4EFE6;
+            text-align: center;
+            padding: 20px;
+            margin-top: 36px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="top">
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#interests">Interests</a>
+        <a href="#goals">Goals</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+    <div class="container">
+
+        <h1>
+            <span style="background-color: #DDA15E; color: #3E362E; padding: 6px 18px; border: 1px solid #BC6C25;">
+                MY PORTFOLIO
+            </span>
+        </h1>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is <b>Anuj Agrawal</b>.<br>
+                I am a <strong>B.Tech Student at SIT Nagpur</strong>, passionate about
+                <i>programming, algorithms, and building software</i>.<br>
+                I enjoy learning new things and improving my technical skills as well as professional skills.
+            </p>
+            <a href="#courses" class="link-btn">View My Projects</a>
+            <a href="#contact" class="link-btn" style="background-color: #606C38;">Hire / Contact Me</a>
+        </section>
+
+        <section id="education">
+            <h2>My Education</h2>
+            <p>
+                <b>Course:</b> Bachelor of Technology (B.Tech)<br>
+                <b>Field:</b> Computer Science / Engineering<br>
+                <b>Year:</b> First Year<br>
+                <b>Institute:</b> <a href="#contact" class="text-link">SIT Nagpur</a>
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <p>
+                I have skills in <b>HTML</b>, <i>CSS</i>,
+                <u>Python</u>, and <strong>Data Structures</strong>. Click a skill to jump to related work:
+            </p>
+            <a href="#courses" class="chip-link">HTML &amp; CSS</a>
+            <a href="#courses" class="chip-link">Python</a>
+            <a href="#courses" class="chip-link">Data Structures</a>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests</h2>
+            <p>
+                I am interested in <b>Programming</b>,
+                <i>Web Technology</i>,
+                <u>Artificial Intelligence and its functioning</u>, and
+                <strong>Emerging Tech</strong>.
+            </p>
+            <a href="#goals" class="chip-link">Programming</a>
+            <a href="#courses" class="chip-link">Web Technology</a>
+            <a href="#goals" class="chip-link">AI &amp; Functioning</a>
+            <a href="#goals" class="chip-link">Emerging Tech</a>
+        </section>
+
+        <section id="goals">
+            <h2>My Goals</h2>
+            <p>
+                My goal is to become a <strong>skilled Artificial Intelligence Engineer</strong>
+                and build useful technology projects and AI models as successful
+                as ChatGPT, Gemini, etc.<br>
+                I want to continuously <u>learn, practice, and improve</u> my skills.
+            </p>
+            <button type="button" class="link-btn" style="background-color: #BC6C25;" onclick="alert('Goal: Become an AI Engineer & build impactful tools!')">
+                Click Goal Reminder
+            </button>
+        </section>
+
+        <section id="courses">
+            <h2>Courses &amp; Projects</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Core Skills Learned</th>
+                        <th>Key Project</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>HTML5, CSS3, Flexbox</td>
+                        <td>
+                            <a href="#top" class="text-link">Personal Portfolio Website</a>
+                        </td>
+                        <td style="color: #4A5D4E; font-weight: bold;">Completed</td>
+                    </tr>
+                    <tr>
+                        <td>Data Structures</td>
+                        <td>Python, Algorithmic Logic</td>
+                        <td>
+                            <a href="#courses" class="text-link" onclick="alert('Arithmetic Solver Application: Built using Python and algorithmic logic.')">
+                                Arithmetic Solver Application
+                            </a>
+                        </td>
+                        <td style="color: #4A5D4E; font-weight: bold;">Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>
+                <b>Email:</b> <a href="mailto:example@email.com" class="text-link">example@email.com</a><br>
+                <b>Phone:</b> <a href="tel:+910000000000" class="text-link">+91 XXXXX XXXXX</a><br>
+                <b>Location:</b> India
+            </p>
+            <a href="mailto:example@email.com" class="link-btn">Email Me</a>
+            <a href="tel:+910000000000" class="link-btn" style="background-color: #606C38;">Call Me</a>
+            <a href="#top" class="link-btn" style="background-color: #BC6C25;">Back to Top</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <h3 style="margin: 0 0 6px 0; color: #DDA15E;">Thank You!</h3>
+        <p style="margin: 0 0 10px 0;">
+            <i>Thank you for visiting my portfolio.</i><br>
+            <small>Created using HTML, External CSS, Internal CSS, and Inline CSS.</small>
+        </p>
+        <a href="#top" style="color: #F4EFE6; background-color: #4A5D4E; padding: 6px 12px; text-decoration: none; font-weight: bold; border-radius: 4px;">
+            Go to Top
+        </a>
+    </footer>
+
+</body>
+</html>

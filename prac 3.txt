@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<!-- saved from url=(0036)file:///D:/vs%20code/Untitled-1.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1 align="center">STUDENT REGISTRATION FORM</h1>
+    <hr>
+
+    <form>
+
+        <!-- Personal Information -->
+        <h2>Personal Information</h2>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Please enter your full name" required="">
+        <br><br>
+
+        <label>Father's Name:</label>
+        <input type="text" name="fathername" placeholder="Please enter father&#39;s name" required="">
+        <br><br>
+
+        <label>Mother's Name:</label>
+        <input type="text" name="mothername" placeholder="Please enter mother&#39;s name" required="">
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required="">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Please enter your email" required="">
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile" placeholder="Please enter your mobile number" required="">
+        <br><br>
+
+        <hr>
+
+        <!-- Address Information -->
+        <h2>Address Information</h2>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="40" placeholder="Please enter your complete address"></textarea>
+        <br><br>
+
+        <label>City:</label>
+        <input type="text" name="city" placeholder="Please enter your city" required="">
+        <br><br>
+
+        <label>State:</label>
+        <select name="state">
+            <option value="">-- Please select your state --</option>
+            <option>Maharashtra</option>
+            <option>Madhya Pradesh</option>
+            <option>Gujarat</option>
+            <option>Rajasthan</option>
+            <option>Goa</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+
+        <label>Pin Code:</label>
+        <input type="text" name="pincode" placeholder="Please enter your pin code" maxlength="6" required="">
+        <br><br>
+
+        <hr>
+
+        <!-- Academic Information -->
+        <h2>Academic Information</h2>
+
+        <label>Course:</label>
+        <select name="course" required="">
+            <option value="">-- Please select your course --</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Sc</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+
+        <label>Branch:</label>
+        <select name="branch">
+            <option value="">-- Please select your branch --</option>
+            <option>Computer Science and Engineering</option>
+            <option>Information Technology</option>
+            <option>Electronics and Telecommunication</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+
+        <label>College Name:</label>
+        <input type="text" name="college" size="40" placeholder="Please enter your college name">
+        <br><br>
+
+        <label>Roll Number:</label>
+        <input type="text" name="rollno" placeholder="Please enter your roll number">
+        <br><br>
+
+        <label>12th Percentage:</label>
+        <input type="number" name="percentage" placeholder="Please enter your percentage" min="0" max="100">
+        <br><br>
+
+        <label>Previous Qualification:</label>
+        <input type="text" name="qualification" placeholder="Please enter your previous qualification">
+        <br><br>
+
+        <hr>
+
+        <!-- Other Information -->
+        <h2>Other Information</h2>
+
+        <label>Hobbies:</label><br>
+
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <input type="checkbox" name="hobby" value="dance"> Dance
+        <input type="checkbox" name="hobby" value="coding"> Coding
+
+        <br><br>
+
+        <label>Upload Photograph:</label>
+        <input type="file" name="photo" accept="image/*">
+        <br><br>
+
+        <label>Choose Your Preferred Language:</label>
+
+        <select name="language">
+            <option>English</option>
+            <option>Hindi</option>
+            <option>Marathi</option>
+        </select>
+
+        <br><br>
+
+        <label>About Yourself:</label><br>
+
+        <textarea name="about" rows="5" cols="50" placeholder="Please write something about yourself"></textarea>
+
+        <br><br>
+
+        <hr>
+
+        <!-- Login Information -->
+        <h2>Login Information</h2>
+
+        <label>Username:</label>
+        <input type="text" name="username" placeholder="Please enter your username" required="">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Please enter your password" required="">
+        <br><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" name="confirm_password" placeholder="Please confirm your password" required="">
+        <br><br>
+
+        <hr>
+
+        <!-- Declaration -->
+        <h2>Declaration</h2>
+
+        <input type="checkbox" name="declaration" required="">
+
+        I declare that the information provided above is true and correct.
+
+        <br><br>
+
+        <input type="submit" value="REGISTER">
+        <input type="reset" value="RESET">
+
+    </form>
+
+
+</body></html>
