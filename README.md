@@ -1,46 +1,47 @@
-# VAE-3: Temperature Monitoring and Alert System
+# VAE-4: Smart Street Light System
 
 ## Project overview
-This Arduino project uses a TMP36 temperature sensor to measure temperature and displays the reading on a 16x2 LCD. It gives a warning using a buzzer and LED when the temperature rises above the configured threshold. When the temperature is below 0°C, the LED blinks.
+This Arduino project uses an LDR (light-dependent resistor) to sense ambient light and control three street-light LEDs. The program gradually dims the LEDs, staggers when each light starts glowing, automatically adjusts its observed light range, and includes basic sensor fault detection.
 
 ## Components shown in the circuit
 - Arduino Uno
-- TMP36 temperature sensor
-- 16x2 LCD
-- Buzzer
-- LED
+- LDR (light-dependent resistor)
+- Three LEDs representing street lights
+- One status LED
 - Resistors
 - Breadboard and jumper wires
 
 ## Circuit
-![Tinkercad circuit](circuit.webp)
+![Smart Street Light circuit](circuit.webp)
 
 ## Arduino code
-The Arduino sketch is in [`vae_3.ino`](vae_3.ino).
+The Arduino sketch is available in [`vae_4.ino`](vae_4.ino).
 
 ## Pin connections from the supplied sketch
 | Component / signal | Arduino pin |
 |---|---|
-| TMP36 output | A0 |
-| Buzzer | D13 |
-| LED | D10 |
-| LCD RS | D12 |
-| LCD Enable | D11 |
-| LCD D4 | D5 |
-| LCD D5 | D4 |
-| LCD D6 | D3 |
-| LCD D7 | D2 |
+| LDR signal | A0 |
+| Street light LED 1 | D9 (PWM) |
+| Street light LED 2 | D10 (PWM) |
+| Street light LED 3 | D11 (PWM) |
+| Status LED | D6 |
 
 ## How it works
-1. The Arduino reads the TMP36 sensor through analog pin A0.
-2. It converts the analog reading into a temperature in Celsius.
-3. The 16x2 LCD displays the temperature.
-4. If the temperature is above 27°C, the buzzer and LED turn on and the LCD displays `WARNING !`.
-5. If the temperature is below 0°C, the buzzer remains off and the LED blinks.
-6. Otherwise, the LCD displays `Normal` and the LED and buzzer remain off.
+1. The Arduino reads the LDR ten times and averages the readings.
+2. It checks for extreme readings that may indicate a sensor/wiring fault.
+3. During a detected fault, all three street-light LEDs are set to 50% brightness and the status LED blinks.
+4. During normal operation, the program updates the observed minimum and maximum LDR readings.
+5. It smooths the sensor reading and maps it to a darkness level.
+6. The three street-light LEDs gradually brighten at different starting darkness levels.
+7. The status LED indicates daytime when the calculated darkness level is below 50.
+8. Sensor readings, calibration range, darkness level, and LED brightness percentages are printed to the Serial Monitor.
 
-## Temperature threshold
-The warning threshold is set to **27°C** in the sketch (`threshold = 27`). You can change this value in the code if required.
+## Important code settings
+- LDR input: `A0`
+- Street-light LED pins: `9`, `10`, and `11`
+- Status LED pin: `6`
+- Fault thresholds: `5` and `1018`
+- Fail-safe street-light brightness: `128` out of `255`
 
 ## Note
-This README and sketch are organised from the code and circuit screenshot supplied for this project. Check the wiring in Tinkercad against the pin table before running the simulation.
+The circuit image and sketch are based on the materials supplied for this project. The code's comments describe the intended features; verify the actual wiring and test the simulation in Tinkercad before using the circuit.
